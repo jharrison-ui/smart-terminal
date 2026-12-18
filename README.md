@@ -71,8 +71,8 @@ https://github.com/user-attachments/assets/5ac577fa-13b1-421b-a1a2-649fb0c95211
 ### 1. Install the binary
 
 ```bash
-git clone https://github.com/sdi2200246/smart-terminal.git
-cd smart-terminal
+git clone https://github.com/sdi2200246/smart-terminal.git ~/smart-terminal
+cd ~/smart-terminal
 cargo install --path .
 ```
 
@@ -84,7 +84,7 @@ Add your API keys and the plugin path to `~/.zshrc`:
 export GROQ_API_KEY="your_groq_api_key"
 export GEMINI_API_KEY="your_gemini_api_key"
 # Alternatively, GOOGLE_API_KEY is also supported.
-source /path/to/smart-terminal/shell/zsh/smart-terminal.plugin.zsh
+source ~/smart-terminal/shell/zsh/smart-terminal.plugin.zsh
 ```
 
 Then load the updated configuration:
